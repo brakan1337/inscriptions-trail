@@ -8,9 +8,7 @@ Les inscriptions en ligne d'un trail de 1 150 coureurs : quotas par épreuve, pl
 
 ![Les épreuves](docs/accueil.jpg)
 
-## Le brief
-
-> Ce projet est un cas d'étude. La course, ses coureurs et ses montants sont fictifs ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Une association organise un trail de printemps avec trois épreuves. Jusqu'ici, les inscriptions passent par un tableur et des virements. Les épreuves se remplissent en quelques jours. Les désistements libèrent des places que personne ne réattribue. Les dossards se font à la main la veille de la course.
 
